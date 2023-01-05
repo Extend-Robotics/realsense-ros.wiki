@@ -13,8 +13,8 @@ D405 has only two RGB sensors for stereo
   - which have 2x infrared for stereo + RGB + infrared projector
 
 Setting different resolution for depth and RGB
-- doesn't result in immediate error
 - doesn't make much sense
+- doesn't result in immediate error
 - but you may get corrupted data
 
 ![image](https://user-images.githubusercontent.com/9095769/210751349-f76f5e9f-2d33-4333-bd02-5eb1f3ba0055.png)
