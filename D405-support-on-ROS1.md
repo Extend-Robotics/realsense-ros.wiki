@@ -20,3 +20,30 @@ Setting different resolution for depth and RGB
 ![image](https://user-images.githubusercontent.com/9095769/210751349-f76f5e9f-2d33-4333-bd02-5eb1f3ba0055.png)
 
 So just keep depth & RGB resolution the same.
+
+# librealsense version
+
+- realsense-ros officially supports librealsense 2.50.0 (stated in readme)
+- according to this [comment](https://github.com/IntelRealSense/librealsense/issues/10335#issuecomment-1077731595) 2.50.0 already supports D405 ("unofficially")
+- official D405 support was added in librealsense [2.51.1](https://github.com/IntelRealSense/librealsense/wiki/Release-Notes#release-2511)
+
+## Easiest Way (with ros-[version]-librealsense2)
+
+- `apt install ros-melodic-librealsense2` (or ros-noetic-librealsense2)
+  - this is 2.50.0 version
+- build this realsense-ros fork in catkin workspace
+
+This means official support for realsense-ros and non-official support for D405
+
+## Alternative Way (with system librealsense2)
+
+The alternative is to:
+- remove ros-[VERSION]-realsense-ros
+- apt install system librealense2 with version >= 2.51.1
+- build this realsense-ros fork in catkin workspace
+
+This means official librealsense2 support for D405 and non-official support for realsense-ros.
+
+Whether there is:
+- some incompatibility between librealsense > 2.50.0 and realsense_ros remains a question
+- something to gain with librealsense > 2.50.0 with D405 remains a question
