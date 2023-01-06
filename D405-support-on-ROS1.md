@@ -47,3 +47,10 @@ This means official librealsense2 support for D405 and non-official support for 
 Whether there is:
 - some incompatibility between librealsense > 2.50.0 and realsense_ros remains a question
 - something to gain with librealsense > 2.50.0 with D405 remains a question
+
+# How this repository was created
+
+- IntelRealSense/realsense-ros was forked
+- extend branch was created from ros1-legacy
+- [fork](https://github.com/rjwb1/realsense-ros) with D405 commit was added as remote
+- the commit with D405 change was cherry-picked on top of last ros1-legacy commit
