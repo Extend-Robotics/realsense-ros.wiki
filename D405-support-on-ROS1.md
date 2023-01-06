@@ -3,6 +3,11 @@ D405 is not officially supported by realsense-ros for ROS1
 The original commit with support comes from:
 - https://github.com/IntelRealSense/realsense-ros/pull/2297
 - https://github.com/IntelRealSense/realsense-ros/issues/2290
+- https://github.com/rjwb1/realsense-ros
+
+This commit is really a single line change that prevented D405 from working.
+
+Whether this means full support remains a question.
 
 # Known Issues
 
@@ -54,3 +59,4 @@ Whether there is:
 - extend branch was created from ros1-legacy
 - [fork](https://github.com/rjwb1/realsense-ros) with D405 commit was added as remote
 - the commit with D405 change was cherry-picked on top of last ros1-legacy commit
+- extend branch was set as default
